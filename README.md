@@ -1,26 +1,29 @@
 <p align="center">
-  <img width="420" height="420" alt="gulchceopencelogo" src="https://github.com/user-attachments/assets/1787aa2f-3305-4353-8dd4-27d08661f6d4" />
+  <img src="https://github.com/user-attachments/assets/be11e97f-f165-4860-9455-e40dde390e16" alt="OpenCE" width="240">
+</p>
+
+
+<p align="center">
+  <a href="https://github.com/OpenCommunityEdition/OpenCE/releases/latest"><img src="https://img.shields.io/github/v/release/OpenCommunityEdition/OpenCE?display_name=release&label=Download&style=for-the-badge" alt="Download"></a>
+  <a href="https://halocombatevolved.com/"><img src="https://img.shields.io/badge/Play-in_browser-blue?style=for-the-badge" alt="Play in browser"></a>
+  <a href="https://discord.gg/9gqcHyr5km"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://zenith.hosting/host/opence"><img src="https://cdn.zenith.hosting/buttons/deploy-with-zenith.svg" alt="Deploy with Zenith" height="28"></a>
 </p>
 
 <h2 align="center">
-  A fork of OpenCE focused on bringing experimental features and enhancements to OpenCE.
+Halo: Combat Evolved for Linux, Windows, Android and the web
 </h2>
 
 <p align="center">
-  <a href="https://github.com/chestahh/GulchCE">github repository</a> ·
-  <a href="https://github.com/chestahh/GulchCE/releases">download the latest release</a> ·
-  <a href="https://www.youtube.com/@pablochestobar">check out the youtube</a>
+<a href="https://github.com/OpenCommunityEdition/OpenCE">OpenCommunityEdition/OpenCE</a> is the Halo: Combat Evolved Xbox decompilation project targeting Linux, 
+Windows, Android and web browsers.
   <br>
   <br>
-  forever <strong>compatible</strong>, for <strong>everyone</strong>
+  <strong>No game data is included. You need your own copy of Halo: Combat Evolved for the original Xbox to get started.</strong>
 </p>
 <hr>
-
 <p align="center">
-  GulchCE is a fork of <a href="https://github.com/OpenCommunityEdition/OpenCE">OpenCommunityEdition/OpenCE</a>- the Halo: Combat Evolved decompilation project targeting Linux, 
-Windows, Android and web browsers.
-<br><br>
-<strong>GulchCE is and always will be compatible with OpenCE, and players on both clients can play together.</strong>
-<br><br>
-Halo is a trademark of Microsoft. GulchCE is a fan project, not made or endorsed by Microsoft, Bungie, 343 Industries, or Halo Studios, and does not include any game assets or content.
+  Halo is a trademark of Microsoft. OpenCE is a fan project, not made or endorsed by Microsoft, Bungie, 343 Industries, or Halo Studios, and does not include any game assets or content.
 </p>
+<hr>
+<br>
